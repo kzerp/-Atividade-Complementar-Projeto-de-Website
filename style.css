@@ -1,0 +1,321 @@
+ /* Estilos para corpo */
+body {
+    font-family: "Inter", sans-serif; /* Usa a fonte Inter */
+    margin: 0;
+    padding: 0;
+    background-color: #fce4ec;
+    color: #4a4a4a;
+    line-height: 1.6;
+}
+
+/* Estilo cabeçalho principal do site */
+.main-header { 
+    background-color: #e91e63;
+    color: #ffffff;
+    padding: 1.5rem 1rem;
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    box-shadow: 0 4px 8px rgba(0,0,0, 0.2);
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+    margin-bottom: 2rem;
+}
+
+.header-content-wrapper {
+    display: flex; /* Usa Flexbox para alinhar o logo e o título */
+    align-items: center; /* Alinha os itens verticalmente ao centro */
+    justify-content: center; /* Centraliza os itens horizontalmente */
+    max-width: 1200px; /* Limita a largura do conteúdo do cabeçalho */
+    margin: 0 auto; /* Centraliza o wrapper na página */
+    gap: 20px; /* Espaçamento entre o logo e o título */
+}
+
+.header-logo {
+    max-height: 80px; /* Altura máxima para o logotipo principal */
+    width: auto; /* Mantém a proporção da imagem */
+    border-radius: 10px; /* Leve arredondamento nas bordas do logo */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2); /* Sombra suave para o logo */
+}
+
+.main-header h1 { /* Para estilizar o h1 dentro do .main-header */
+    font-family: 'Bebas Neue', cursive; /* Use a fonte Bebas Neue para o título */
+    font-size: 2.8rem; /* Tamanho do título principal */
+    margin: 0; /* Remove margem padrão do h1 */
+    letter-spacing: 2px; /* Espaçamento entre as letras */
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.1); /* Sombra no texto */
+}
+
+
+/* Estilo para títulos de seção */
+h2 {
+    font-size: 2.4rem;
+    color: #ad1457;
+    text-align: center;
+    margin-bottom: 2rem;
+    font-weight: 600;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+h2::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translate(-50%);
+    width: 80px;
+    height: 3px;
+    background-color: #ad1457;
+    border-radius: 5px;
+}
+
+.imagem-centralizada {
+    display: block;
+    margin: 0 auto;
+    max-width: 25%;
+    height: auto;
+}
+
+/* Estilos para o container principal - Centralização */
+.containeir {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 1rem;
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0,0,0, 0.1);
+}
+
+/* Estilo para a frase "Panificadora VIEIRA Pães & Cia" com o logo */
+.panificadora-info {
+    font-size: 1.5rem; /* Tamanho da fonte para a frase */
+    font-weight: 700;
+    color: #ad1457; /* Cor do texto */
+    text-align: center; 
+    margin: 1.5rem 0;
+}
+
+.panificadora-info p {
+    margin: 0; /* Remove margem padrão do parágrafo */
+    padding-left: 10px; /* Espaçamento entre o logo e o texto */
+}
+
+/* Estilo galeria */
+.gallery {
+    text-align: center;
+}
+
+/* Container para as fotos */
+.gallery-photos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    justify-items: center;
+}
+
+/* Estilo para cada foto na galeria */
+.photo {
+    background-color: #ffebee;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0, 0.1);
+    transition: transform 0.3s ease-in-out;
+    width: 100%;
+    max-width: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 1rem;
+}
+
+.photo:hover {
+    transform: translateY(-5px) scale(1.05); /* Efeito de zoom mais sutil */
+    cursor: pointer; /* Indica que é clicável */
+}
+
+.photo img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 3px solid #e91e63;
+}
+
+.photo p {
+    margin: 1rem 0.5rem 0.5rem;
+    font-weight: 600;
+    color: #6a1b9a;
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+/* Estilo para as seções "Sobre Nós" e "Contato" */
+.about-us, .contact {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0,0,0, 0.1);
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.about-us p, .contact p {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    color: #555;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.about-us strong {
+    color: #ad1457;
+    font-weight: 700;
+}
+
+/* Estilo para links de contato/redes sociais */
+.contact a {
+    color: #ad1457;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.contact a:hover {
+    color: #c2185b;
+    text-decoration: underline;
+}
+
+/* Estilo para o rodapé */
+footer {
+    background-color: #ad1457;
+    color: #ffffff;
+    text-align: center;
+    padding: 1.5rem 1rem;
+    font-size: 0.9rem;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    margin-top: 2rem;
+}
+
+/* ---------------------------------------------------- */
+/* --- ESTILOS PARA O MODAL (LIGHTBOX) DO JAVASCRIPT --- */
+/* ---------------------------------------------------- */
+
+/* O Container do Modal (escondido por padrão) */
+.modal-lightbox {
+    display: none; /* Escondido por padrão */
+    position: fixed; /* Fica no topo de tudo */
+    z-index: 1000; /* Alto z-index para estar acima de outros elementos */
+    padding-top: 60px; /* Posição do conteúdo a partir do topo */
+    left: 0;
+    top: 0;
+    width: 100%; 
+    height: 100%;
+    overflow: auto; /* Habilita scroll se necessário */
+    background-color: rgba(0,0,0,0.9); /* Preto com transparência */
+}
+
+/* Conteúdo do Modal (A Imagem) */
+.modal-content {
+    margin: auto;
+    display: block;
+    width: 80%; /* Largura da imagem */
+    max-width: 700px; /* Limite de tamanho */
+    animation-name: zoom; /* Efeito de zoom ao abrir */
+    animation-duration: 0.6s;
+}
+
+.modal-content img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+/* Animação de Zoom */
+@keyframes zoom {
+    from {transform:scale(0)} 
+    to {transform:scale(1)}
+}
+
+/* Botão de Fechar */
+.fechar {
+    position: absolute;
+    top: 15px;
+    right: 35px;
+    color: #f1f1f1;
+    font-size: 40px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.fechar:hover,
+.fechar:focus {
+    color: #bbb;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* ------------------------------------------------ */
+/* --- MEDIA QUERIES PARA RESPONSIVIDADE (MOBILE) --- */
+/* ------------------------------------------------ */
+@media (max-width: 768px) {
+    .main-header {
+        font-size: 2rem;
+        padding: 1rem;
+    }
+    .header-content-wrapper {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .main-header h1 {
+        font-size: 2em;
+    }
+    .header-logo {
+        max-height: 60px;
+    }
+    h2 {
+        font-size: 1.7rem;
+    }
+
+    .panificadora-info {
+        font-size: 1.3rem;
+    }
+
+    .gallery-photos {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+    .photo {
+        max-width: none;
+    }
+
+    .about-us, .contact {
+        padding: 1.5rem;
+    }
+
+    .about-us p, .contact p {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .main-header h1 {
+        font-size: 1.8em;
+    }
+    .header-logo {
+        max-height: 50px;
+    }
+    .containeir {
+        padding: 0 15px;
+    }
+    .gallery-photos {
+        grid-template-columns: 1fr;
+    }
+    .photo img {
+        height: 180px;
+    }
+    .panificadora-info {
+        font-size: 1.1rem;
+    }
+}
